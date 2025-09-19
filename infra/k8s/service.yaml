@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: epic-aarohi-1f53f46bec-srv
+spec:
+  selector:
+    app: epic-aarohi-1f53f46bec
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
